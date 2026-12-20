@@ -5,6 +5,9 @@
 
 <div align="center">
 
+  <img src="./profile-banner.png" width="100%" alt="Jonathan's developer profile banner" />
+
+
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=800&lines=Full-Stack+Developer;Building+software+that+solves+real+problems;Turning+ideas+into+working+systems;Engineering+with+creativity+and+purpose" alt="Typing introduction" />
 
   <br />
