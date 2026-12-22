@@ -5,7 +5,7 @@
 
 <div align="center">
 
-  <img src="./profile-banner.png" width="100%" alt="Jonathan Mugisa — Full-Stack Developer" />
+  <img src="./profile-banner.svg" width="100%" alt="Jonathan Mugisa — Full-Stack Developer" />
 
   <h1>Jonathan Mugisa</h1>
   <h3>Full-Stack Developer | Software Engineer | Product Builder</h3>
@@ -89,33 +89,33 @@ My development toolkit includes the following technologies and areas:
 
 *The toolkit shown here reflects technologies I work with and explore; the right stack always depends on the project.*
 
-## Projects & Engineering Interests
+## Selected Projects & Engineering Interests
 
-I enjoy building products in different domains. A few ongoing areas of work illustrate the kinds of problems I like exploring.
+I enjoy building products in different domains. These projects represent the kinds of problems I like exploring and the systems I work to bring to life.
 
 ### Aurelia — Music Performance Software
 
 A desktop-oriented music performance system focused on keyboard workflows, MIDI integration, instrument voices, sound shaping, and a flexible performance experience.
 
-**Engineering interests:** desktop application development, audio-oriented software, interaction design, and configurable systems.
+**Engineering focus:** desktop application development, audio-oriented software, interaction design, and configurable systems.
 
 ### ForgePilot AI — AI-Assisted Engineering
 
 An initiative exploring how AI and automation can support software development workflows and help make engineering processes more effective.
 
-**Engineering interests:** AI integration, automation, developer tooling, and workflow design.
+**Engineering focus:** AI integration, automation, developer tooling, and workflow design.
 
 ### EcoID — Digital Identity & Opportunity Platform
 
 A platform concept focused on digital identity, evidence-backed profiles, skills, experience, and connecting people with meaningful opportunities.
 
-**Engineering interests:** platform architecture, identity workflows, data modelling, and role-based systems.
+**Engineering focus:** platform architecture, identity workflows, data modelling, and role-based systems.
 
 ### Education Technology
 
 Development work exploring school administration and education platforms, with an interest in connected workflows and practical digital tools for educational environments.
 
-**Engineering interests:** business workflows, data-driven applications, and user-centred systems.
+**Engineering focus:** business workflows, data-driven applications, and user-centred systems.
 
 <sub>Several projects are developed in private repositories. Their source code is not publicly accessible; I can discuss the engineering scope and share suitable demonstrations where available.</sub>
 
