@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071426"/><stop offset=".55" stop-color="#101b3d"/><stop offset="1" stop-color="#171044"/></linearGradient>
+ <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#22d3ee"/><stop offset=".55" stop-color="#6285ff"/><stop offset="1" stop-color="#c084fc"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1280" height="420" rx="24" fill="url(#bg)"/>
+<g opacity=".18" stroke="#4c8bff" fill="none">
+ <path d="M0 320L170 210 310 285 470 110 630 230 800 95 950 190 1100 70 1280 160"/>
+ <path d="M0 360L170 250 310 325 470 150 630 270 800 135 950 230 1100 110 1280 200"/>
+ <path d="M100 0V420M260 0V420M420 0V420M580 0V420M740 0V420M900 0V420M1060 0V420M1220 0V420"/>
+</g>
+<g fill="none" stroke="url(#line)" stroke-width="2" opacity=".75" filter="url(#glow)">
+ <path d="M40 340C230 245 310 395 500 295S790 210 920 275 1120 330 1240 220"/>
+ <circle cx="500" cy="295" r="5" fill="#22d3ee"/><circle cx="920" cy="275" r="5" fill="#a78bfa"/>
+</g>
+<g transform="translate(58 70)">
+ <rect width="350" height="235" rx="16" fill="#08101f" stroke="#2b6eaa" stroke-width="2"/>
+ <rect width="350" height="34" rx="16" fill="#142745"/>
+ <circle cx="20" cy="17" r="5" fill="#fb7185"/><circle cx="39" cy="17" r="5" fill="#fbbf24"/><circle cx="58" cy="17" r="5" fill="#34d399"/>
+ <g font-family="monospace" font-size="13">
+ <text x="22" y="66" fill="#8da9d2">const</text><text x="68" y="66" fill="#67e8f9"> buildProduct</text><text x="174" y="66" fill="#d8e4ff"> = async () =&gt; {</text>
+ <text x="22" y="96" fill="#c4b5fd">  design</text><text x="83" y="96" fill="#e2e8f0">();</text>
+ <text x="22" y="126" fill="#c4b5fd">  engineer</text><text x="104" y="126" fill="#e2e8f0">();</text>
+ <text x="22" y="156" fill="#c4b5fd">  ship</text><text x="65" y="156" fill="#e2e8f0"> usefulSoftware();</text>
+ <text x="22" y="186" fill="#67e8f9">  return</text><text x="82" y="186" fill="#e2e8f0"> value;</text>
+ <text x="22" y="216" fill="#d8e4ff">};</text>
+ </g>
+</g>
+<g transform="translate(965 82)" fill="none" stroke="#38bdf8" stroke-width="2">
+ <rect x="0" y="0" width="245" height="65" rx="12" fill="#0c2342" stroke="#2563eb"/>
+ <rect x="0" y="82" width="245" height="65" rx="12" fill="#0c2342" stroke="#7c3aed"/>
+ <rect x="0" y="164" width="245" height="65" rx="12" fill="#0c2342" stroke="#0891b2"/>
+ <path d="M24 22h36v22H24zM36 11v11M48 11v11M78 32h135M78 42h90" opacity=".8"/>
+ <path d="M24 103h36v22H24zM78 114h135M78 124h90" stroke="#c4b5fd"/>
+ <path d="M24 185h36v22H24zM78 196h135M78 206h90" stroke="#67e8f9"/>
+</g>
+<g font-family="Arial,Helvetica,sans-serif" fill="#f8fafc">
+ <text x="455" y="125" font-size="22" letter-spacing="5" fill="#67e8f9">FULL-STACK DEVELOPER</text>
+ <text x="455" y="190" font-size="48" font-weight="700">Jonathan Mugisa</text>
+ <text x="455" y="232" font-size="19" fill="#cbd5e1">Software Engineer  •  Product Builder</text>
+ <path d="M455 258H875" stroke="url(#line)" stroke-width="4" stroke-linecap="round"/>
+ <text x="455" y="298" font-size="16" fill="#cbd5e1">Web applications · Backend systems · AI-enabled products</text>
+ <text x="455" y="328" font-size="16" fill="#94a3b8">Thoughtful engineering. Practical solutions. Real-world impact.</text>
+</g>
+<rect x="2" y="2" width="1276" height="416" rx="23" fill="none" stroke="#345b91" opacity=".65"/>
+</svg>
