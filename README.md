@@ -5,7 +5,7 @@
 
 <div align="center">
 
-  <img src="./profile-banner.svg" width="100%" alt="Jonathan Mugisa — Full-Stack Developer" />
+  <img src="./profile-banner.gif" width="100%" alt="Jonathan Mugisa — Full-Stack Developer" />
 
   <h1>Jonathan Mugisa</h1>
   <h3>Full-Stack Developer | Software Engineer | Product Builder</h3>
