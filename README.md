@@ -5,119 +5,159 @@
 
 <div align="center">
 
-  <img src="./profile-banner.png" width="100%" alt="Jonathan's developer profile banner" />
+  <img src="./profile-banner.png" width="100%" alt="Jonathan Mugisa — Full-Stack Developer" />
 
   <h1>Jonathan Mugisa</h1>
-
-  <h3>Full-Stack Developer · Software Engineer · Product Builder</h3>
+  <h3>Full-Stack Developer | Software Engineer | Product Builder</h3>
 
   <p>
-    I design and build practical digital products, from user-facing interfaces to backend systems and the infrastructure behind them.
+    Building useful digital products with thoughtful interfaces, dependable backend systems, and practical engineering.
   </p>
 
   <p>
     <a href="https://github.com/jonaacoustic-a11y">
-      <img src="https://img.shields.io/badge/GitHub-jonaacoustic--a11y-181717?style=for-the-badge&logo=github" alt="GitHub profile" />
+      <img src="https://img.shields.io/badge/GitHub-jonaacoustic--a11y-181717?style=for-the-badge&logo=github" alt="GitHub" />
     </a>
-    <img src="https://img.shields.io/badge/Open%20to-Suitable%20Opportunities-238636?style=for-the-badge" alt="Open to suitable opportunities" />
+    <img src="https://img.shields.io/badge/OPEN%20TO-CAREER%20OPPORTUNITIES-238636?style=for-the-badge" alt="Open to career opportunities" />
   </p>
+
+  <p><i>From idea to implementation — building software that solves real problems.</i></p>
 
 </div>
 
 ---
 
-## About Me
+## Profile
 
-I'm **Jonathan Mugisa**, a Full-Stack Developer focused on turning ideas and real-world problems into useful, well-structured software.
+I'm **Jonathan Mugisa**, a Full-Stack Developer who enjoys designing, building, and improving software products.
 
-I enjoy working across the development lifecycle: understanding a problem, planning a solution, designing the experience, building the application, connecting services and data, and improving the result through testing and iteration.
+My work and interests span the complete product-development process: understanding requirements, shaping user experiences, building application features, developing backend services, working with databases, integrating tools, and improving reliability.
 
-I am particularly interested in building products that are reliable, maintainable, useful to people, and capable of growing beyond an initial prototype.
+I enjoy taking on challenging ideas, breaking them into practical engineering tasks, and steadily turning them into usable systems. I value clear communication, thoughtful problem-solving, maintainable code, and continuous learning.
 
-- **Full-stack development:** Building frontend experiences and backend application systems.
-- **Product engineering:** Turning concepts and requirements into working software.
-- **Backend & data:** Designing APIs, application logic, and data-driven features.
-- **AI & automation:** Exploring practical ways to integrate intelligent capabilities into software.
-- **Continuous improvement:** Learning, testing, refining, and strengthening the systems I build.
+### What I bring to a team
 
-## Open to Opportunities
+- **End-to-end thinking:** I consider the frontend, backend, data, integrations, and deployment as parts of one product.
+- **Problem-solving:** I work to understand the actual need before choosing an implementation.
+- **Product mindset:** I care about usability and whether a feature solves the problem it was built for.
+- **Ownership and growth:** I take responsibility for learning, improving, and following work through.
+- **Adaptability:** I can explore unfamiliar tools and technologies when a project calls for them.
 
-**I welcome suitable opportunities to contribute, learn, and deliver meaningful results.**
+## Open to Work & Collaboration
 
-I'm interested in:
-- Full-stack developer roles and suitable entry-level opportunities.
-- Freelance and contract development projects.
-- Building web applications and backend services.
-- AI-enabled products and workflow automation.
-- Collaborations with developers, teams, startups, and businesses.
+I'm actively welcoming opportunities to contribute to real products and engineering teams.
 
-If you have a product to build, a technical challenge to solve, or a team that could use a committed developer, feel free to reach out through my [GitHub profile](https://github.com/jonaacoustic-a11y).
+**I'm interested in:**
 
-I'm happy to discuss a project, understand the requirements, and establish whether I can contribute.
+- Full-Stack Developer and Web Developer roles.
+- Junior, associate, and other suitable developer opportunities.
+- Freelance and contract software development.
+- Frontend applications, backend services, and API development.
+- AI-enabled applications and workflow automation.
+- Product-building partnerships and technical collaborations.
 
-## Technical Skills
+Whether you need a developer to join a team, help deliver a feature, improve an existing application, or build a product from the ground up, I'm open to discussing the requirements.
 
-The technologies and tools I work with include:
+**Hiring or have a project in mind?** Reach out through [my GitHub profile](https://github.com/jonaacoustic-a11y). I welcome a conversation about the role, scope, expectations, and how I could contribute.
 
+## Technical Toolkit
+
+My development toolkit includes the following technologies and areas:
+
+### Languages & frontend
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,js,html,css,react,nextjs,nodejs,nestjs,postgres,redis,prisma,git,github,linux,vscode,docker,supabase" alt="Technologies: TypeScript, JavaScript, HTML, CSS, React, Next.js, Node.js, NestJS, PostgreSQL, Redis, Prisma, Git, GitHub, Linux, VS Code, Docker and Supabase" />
+  <img src="https://skillicons.dev/icons?i=ts,js,html,css,react,nextjs" alt="TypeScript, JavaScript, HTML, CSS, React and Next.js" />
 </p>
 
-| Area | Technologies and focus |
+### Backend, databases & infrastructure
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,postgres,redis,prisma,docker,supabase" alt="Node.js, NestJS, PostgreSQL, Redis, Prisma, Docker and Supabase" />
+</p>
+
+### Tools & environment
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode" alt="Git, GitHub, Linux and Visual Studio Code" />
+</p>
+
+| Focus | Technologies / practices |
 | --- | --- |
-| Frontend | React, Next.js, JavaScript, TypeScript, HTML, CSS |
-| Backend | Node.js, NestJS, API development, application logic |
-| Databases & data | PostgreSQL, Prisma, Redis |
-| Development tools | Git, GitHub, VS Code, Linux |
-| Infrastructure & services | Docker, Supabase |
+| Frontend | React, Next.js, TypeScript, JavaScript, HTML, CSS |
+| Backend | Node.js, NestJS, API development, server-side application logic |
+| Data | PostgreSQL, Prisma, Redis, data modelling |
+| Infrastructure | Docker, Supabase, Linux |
+| Workflow | Git, GitHub, VS Code, iterative development |
 
-I keep expanding this toolkit as project requirements and engineering challenges evolve.
+*The toolkit shown here reflects technologies I work with and explore; the right stack always depends on the project.*
 
-## Selected Work
+## Projects & Engineering Interests
 
-I build across different product areas, with an emphasis on solving practical problems and developing complete systems.
+I enjoy building products in different domains. A few ongoing areas of work illustrate the kinds of problems I like exploring.
 
 ### Aurelia — Music Performance Software
 
-A desktop-oriented music and keyboard performance project exploring instrument voices, sound shaping, MIDI workflows, and a more flexible live-performance experience.
+A desktop-oriented music performance system focused on keyboard workflows, MIDI integration, instrument voices, sound shaping, and a flexible performance experience.
+
+**Engineering interests:** desktop application development, audio-oriented software, interaction design, and configurable systems.
 
 ### ForgePilot AI — AI-Assisted Engineering
 
-An initiative focused on applying AI and automation to software engineering workflows and development productivity.
+An initiative exploring how AI and automation can support software development workflows and help make engineering processes more effective.
+
+**Engineering interests:** AI integration, automation, developer tooling, and workflow design.
 
 ### EcoID — Digital Identity & Opportunity Platform
 
-A platform concept centered on digital identity, verifiable information, skills, experience, and connecting people with opportunities.
+A platform concept focused on digital identity, evidence-backed profiles, skills, experience, and connecting people with meaningful opportunities.
+
+**Engineering interests:** platform architecture, identity workflows, data modelling, and role-based systems.
 
 ### Education Technology
 
-Work on school management and education platforms, exploring digital administration, connected workflows, and better tools for educational environments.
+Development work exploring school administration and education platforms, with an interest in connected workflows and practical digital tools for educational environments.
 
-<sub>Some of these projects are actively developed in private repositories. Their source code is not publicly accessible, but project details and relevant demonstrations can be discussed where available.</sub>
+**Engineering interests:** business workflows, data-driven applications, and user-centred systems.
 
-## How I Approach Engineering
+<sub>Several projects are developed in private repositories. Their source code is not publicly accessible; I can discuss the engineering scope and share suitable demonstrations where available.</sub>
 
-I aim to bring the following principles to every project:
+## Engineering Principles
 
-- **Understand the problem:** Build for actual needs rather than adding complexity without purpose.
-- **Write maintainable software:** Prefer clear structure, sensible architecture, and code that can evolve.
-- **Think across the stack:** Consider the user experience, backend, data, integrations, and deployment together.
-- **Value reliability:** Test important functionality and investigate problems instead of hiding them.
-- **Keep learning:** Stay curious, accept feedback, and improve through practice.
+| Principle | How I apply it |
+| --- | --- |
+| Understand first | Clarify the problem, users, and requirements before building. |
+| Keep it maintainable | Use clear structure and implementations that can evolve. |
+| Build for real use | Consider usability, reliability, and practical constraints. |
+| Verify the work | Test important behaviour and investigate defects. |
+| Improve continuously | Learn from feedback and refine the solution. |
 
-## Let's Connect
+## GitHub Activity
 
-I'm open to conversations about development roles, freelance projects, collaborations, and interesting technical challenges.
+<div align="center">
 
-**GitHub:** [github.com/jonaacoustic-a11y](https://github.com/jonaacoustic-a11y)
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=jonaacoustic-a11y&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub contribution statistics" />
 
-If you're hiring or looking for a developer to help bring a product to life, I'd be glad to hear about the opportunity.
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jonaacoustic-a11y&layout=compact&theme=tokyonight&hide_border=true" alt="Most used public repository languages" />
+
+  <br />
+
+  <img src="https://streak-stats.demolab.com?user=jonaacoustic-a11y&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+
+</div>
+
+<sub>These cards are generated by third-party services and may occasionally be unavailable or delayed. Language statistics reflect public repository data, not a complete measure of experience.</sub>
+
+## Let's Build Something Useful
+
+I'm interested in working with people and teams who value thoughtful engineering, collaboration, and practical results.
+
+If you're recruiting, building a product, or looking for development support, I'd be glad to hear from you.
+
+**GitHub:** [@jonaacoustic-a11y](https://github.com/jonaacoustic-a11y)
 
 ---
 
 <div align="center">
 
-  **BUILD THOUGHTFULLY. SOLVE REAL PROBLEMS. KEEP IMPROVING.**
+  **BUILD THOUGHTFULLY. SOLVE REAL PROBLEMS. DELIVER WITH PURPOSE.**
 
   <sub>Jonathan Mugisa · Full-Stack Developer</sub>
 
